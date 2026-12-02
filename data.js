@@ -71,6 +71,11 @@ window.LILI = {
 
   /* ---- HERO ---------------------------------------------------------------- */
   hero: {
+    // SFONDO VIDEO: metti il file in /assets (es. "assets/hero.mp4") e il poster
+    // (prima immagine, mostrata mentre il video carica). Se "video" è vuoto,
+    // lo sfondo resta il gradiente premium. Il video parte muto, in loop, autoplay.
+    video: "assets/hero.mp4",
+    videoPoster: "assets/hero-poster.jpg",
     occhiello: "Il salotto premium · Sant'Antimo",
     titolo: "Lilì",
     claim: "Dove ogni serata diventa un ricordo.",

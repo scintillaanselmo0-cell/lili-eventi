@@ -87,6 +87,15 @@
 
   /* ---------- HERO ---------- */
   function buildHero() {
+    // sfondo video (se impostato in data.js e il file esiste)
+    var hv = $("#heroVideo");
+    if (hv && D.hero.video) {
+      if (D.hero.videoPoster) hv.setAttribute("poster", D.hero.videoPoster);
+      hv.src = D.hero.video;
+      hv.addEventListener("loadeddata", function () { hv.hidden = false; });
+      hv.addEventListener("error", function () { hv.hidden = true; }); // fallback = gradiente
+      var pl = hv.play(); if (pl && pl.catch) pl.catch(function () {});
+    }
     $("#heroOcchiello").textContent = D.hero.occhiello;
     $("#heroTitle").textContent = D.brand.nome;
     $("#heroClaim").textContent = D.hero.claim;
