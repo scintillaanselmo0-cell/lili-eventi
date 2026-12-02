@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#140b1c" />
+
+  <!-- SEO di base (titolo e descrizione reali sono anche in data.js) -->
+  <title>Lilì — Restaurant Club &amp; Dinner Show a Sant'Antimo (NA)</title>
+  <meta name="description" content="Lilì, il salotto premium di Sant'Antimo: dinner show, cocktail bar, cucina ed eventi privati. Prenota la tua serata o affidaci la tua festa. Via Appia Sud, Km 19." />
+  <link rel="canonical" href="https://scintillaanselmo0-cell.github.io/lili-eventi/" />
+
+  <!-- Open Graph / social (WhatsApp, Instagram, Facebook) -->
+  <meta property="og:type" content="restaurant.restaurant" />
+  <meta property="og:site_name" content="Lilì" />
+  <meta property="og:title" content="Lilì — Il salotto premium · Dinner Show &amp; Eventi Privati" />
+  <meta property="og:description" content="Cena, spettacolo e cocktail in un'unica serata a Sant'Antimo (NA). Prenota la tua serata su WhatsApp." />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta property="og:locale" content="it_IT" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon / icone -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <!-- Font: Cormorant Garamond (titoli) + Manrope (testi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__brand" aria-label="Lilì — home">
+        <img src="assets/logo.webp" width="40" height="40" alt="Logo Lilì" class="nav__logo" />
+        <span class="nav__name">Lilì</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Navigazione principale"></nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__occhiello" id="heroOcchiello"></p>
+      <h1 class="hero__title" id="heroTitle">Lilì</h1>
+      <p class="hero__claim" id="heroClaim"></p>
+      <p class="hero__desc" id="heroDesc"></p>
+
+      <div class="hero__status" id="heroStatus" aria-live="polite"></div>
+
+      <div class="hero__cta">
+        <a class="btn btn--wa" id="heroWa" href="#prenota">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.519 5.26l-.999 3.648 3.736-.979zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          Prenota su WhatsApp
+        </a>
+        <a class="btn btn--ghost" id="heroCall" href="#">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.53 15.53 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.56 1 1 0 01-.24 1.02l-2.21 2.21z"/></svg>
+          Chiama
+        </a>
+      </div>
+    </div>
+    <a href="#esperienza" class="hero__scroll" aria-label="Scorri">↓</a>
+  </section>
+
+  <main>
+    <!-- Sezioni generate da data.js -->
+    <div id="sections"></div>
+
+    <!-- ===================== GALLERIA ===================== -->
+    <section class="section section--gallery" id="galleria">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">In sala</p>
+        <h2 class="section__title">Uno sguardo a Lilì</h2>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section section--about" id="about">
+      <div class="about">
+        <div class="about__text reveal">
+          <p class="section__eyebrow">Chi siamo</p>
+          <h2 class="section__title" id="aboutTitle"></h2>
+          <div id="aboutParas"></div>
+        </div>
+        <div class="about__numbers reveal" id="aboutNumbers"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PRENOTA ===================== -->
+    <section class="section section--prenota" id="prenota">
+      <div class="prenota reveal">
+        <p class="section__eyebrow">Prenota</p>
+        <h2 class="section__title" id="prenotaTitle"></h2>
+        <p class="prenota__sub" id="prenotaSub"></p>
+
+        <div class="prenota__card">
+          <div class="field">
+            <label>Tipo di serata</label>
+            <div class="chips" id="chipsTipo"></div>
+          </div>
+          <div class="prenota__row">
+            <div class="field">
+              <label for="pPersone">Persone</label>
+              <input type="number" id="pPersone" min="1" max="300" inputmode="numeric" placeholder="es. 8" />
+            </div>
+            <div class="field">
+              <label for="pData">Data</label>
+              <input type="date" id="pData" />
+            </div>
+          </div>
+          <a class="btn btn--wa btn--block" id="prenotaWa" href="#">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.519 5.26l-.999 3.648 3.736-.979zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            Apri WhatsApp con la richiesta
+          </a>
+          <p class="prenota__conferma" id="prenotaConferma" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATTI ===================== -->
+    <section class="section section--contatti" id="contatti">
+      <div class="section__head reveal">
+        <p class="section__eyebrow">Dove siamo</p>
+        <h2 class="section__title">Contatti</h2>
+      </div>
+      <div class="contatti">
+        <div class="contatti__info reveal">
+          <div class="contatti__status" id="contattiStatus" aria-live="polite"></div>
+          <ul class="contatti__list" id="contattiList"></ul>
+          <div class="contatti__socials" id="contattiSocials"></div>
+        </div>
+        <div class="contatti__map reveal">
+          <iframe id="map" title="Mappa Lilì" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <img src="assets/logo.webp" width="48" height="48" alt="Logo Lilì" class="footer__logo" />
+      <p class="footer__name" id="footerName"></p>
+      <p class="footer__addr" id="footerAddr"></p>
+      <p class="footer__credit" id="footerCredit"></p>
+    </div>
+  </footer>
+
+  <!-- ===================== STICKY BAR MOBILE ===================== -->
+  <div class="stickybar" id="stickybar">
+    <a class="stickybar__btn stickybar__btn--call" id="stickCall" href="#">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.53 15.53 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.56 1 1 0 01-.24 1.02l-2.21 2.21z"/></svg>
+      Chiama
+    </a>
+    <a class="stickybar__btn stickybar__btn--book" href="#prenota">
+      Prenota
+    </a>
+  </div>
+
+  <!-- ===================== WHATSAPP FLOTTANTE ===================== -->
+  <a class="wa-float" id="waFloat" href="#" aria-label="Scrivici su WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.519 5.26l-.999 3.648 3.736-.979zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <!-- JSON-LD generato da app.js -->
+  <script id="jsonld" type="application/ld+json"></script>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
