@@ -59,6 +59,7 @@
     var links = $("#navLinks");
     var items = [];
     D.sezioni.forEach(function (s) { items.push({ href: "#" + s.id, label: s.nav || s.titolo }); });
+    if (D.video && D.video.items && D.video.items.length) items.push({ href: "#video", label: D.video.nav || "Video" });
     items.push({ href: "#about", label: "Chi siamo" });
     items.push({ href: "#prenota", label: "Prenota" });
     items.push({ href: "#contatti", label: "Contatti" });
@@ -145,6 +146,35 @@
       var list = el("div", "list");
       list.innerHTML = s.items.map(cardHtml).join("");
       sec.appendChild(list);
+      wrap.appendChild(sec);
+    });
+  }
+
+  /* ---------- VIDEO (sezioni dedicate) ---------- */
+  function buildVideos() {
+    var wrap = $("#videoSections");
+    if (!wrap || !D.video || !D.video.items || !D.video.items.length) return;
+    var intro = el("section", "section video-intro");
+    intro.id = "video";
+    intro.innerHTML =
+      '<div class="section__head reveal">' +
+      (D.video.eyebrow ? '<p class="section__eyebrow">' + esc(D.video.eyebrow) + "</p>" : "") +
+      '<h2 class="section__title">' + esc(D.video.titolo) + "</h2>" +
+      (D.video.sottotitolo ? '<p class="section__subtitle">' + esc(D.video.sottotitolo) + "</p>" : "") +
+      "</div>";
+    wrap.appendChild(intro);
+    D.video.items.forEach(function (v, i) {
+      var sec = el("section", "vsection reveal" + (i % 2 ? " vsection--rev" : ""));
+      sec.innerHTML =
+        '<div class="vsection__text">' +
+          '<h3 class="vsection__title">' + esc(v.titolo) + "</h3>" +
+          (v.descrizione ? '<p class="vsection__desc">' + esc(v.descrizione) + "</p>" : "") +
+        "</div>" +
+        '<div class="vsection__media">' +
+          '<video controls preload="none" playsinline poster="' + esc(v.poster) + '" width="720" height="1280">' +
+            '<source src="' + esc(v.file) + '" type="video/mp4">' +
+          "</video>" +
+        "</div>";
       wrap.appendChild(sec);
     });
   }
@@ -349,6 +379,7 @@
     buildNav();
     buildHero();
     buildSections();
+    buildVideos();
     buildGallery();
     buildAbout();
     buildPrenota();

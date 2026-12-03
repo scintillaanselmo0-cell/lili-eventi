@@ -174,6 +174,27 @@ h1, h2, h3, .serif {
 .menu-section__title { font-size: clamp(1.7rem,6.5vw,2.4rem); color: var(--ink); font-weight: 600; }
 .menu-section__sub { color: var(--accent); font-style: italic; font-family: "Cormorant Garamond", serif; font-size: 1.15rem; }
 
+/* ---------------- VIDEO (sezioni dedicate) ---------------- */
+.video-intro { padding-bottom: var(--s-2); }
+.vsection {
+  max-width: var(--maxw); margin: 0 auto; padding: var(--s-4) var(--s-3);
+  display: grid; gap: var(--s-4); align-items: center;
+}
+.vsection__title { font-family: "Cormorant Garamond", serif; font-size: clamp(1.7rem, 7vw, 2.4rem); color: var(--ink); font-weight: 600; }
+.vsection__desc { color: var(--ink-soft); margin-top: .6rem; font-size: 1rem; max-width: 44ch; }
+.vsection__media { width: 100%; max-width: 330px; margin: 0 auto; }
+.vsection__media video {
+  width: 100%; aspect-ratio: 9/16; display: block; object-fit: cover;
+  border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--dark);
+  box-shadow: var(--shadow);
+}
+@media (min-width: 768px) {
+  .vsection { grid-template-columns: 1fr 1fr; gap: var(--s-6); padding: var(--s-5) var(--s-4); }
+  .vsection__media { max-width: 300px; }
+  .vsection--rev .vsection__text { order: 2; }
+  .vsection--rev .vsection__media { order: 1; }
+}
+
 /* ---------------- GALLERIA ---------------- */
 .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s-2); }
 .gtile { position: relative; aspect-ratio: 4/5; border-radius: var(--r); overflow: hidden; border: 1px solid var(--line); background: var(--bg-3); display: flex; align-items: flex-end; }

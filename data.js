@@ -228,6 +228,37 @@ window.LILI = {
     { titolo: "L'atmosfera",          img: "assets/gallery/atmosfera.webp" },
   ],
 
+  /* ---- VIDEO (una sezione dedicata per ciascun video) ---------------------
+     Metti i file in /assets/video/ e il poster (immagine di copertina).
+     Aggiungi/togli elementi liberamente: ogni video diventa una sua sezione.
+  --------------------------------------------------------------------------- */
+  video: {
+    nav: "Video",
+    eyebrow: "Guarda Lilì",
+    titolo: "Lilì in movimento",
+    sottotitolo: "Tre sguardi: il locale, la tavola e lo show.",
+    items: [
+      {
+        titolo: "Il locale",
+        descrizione: "Ambienti, luci e dettagli del salotto premium di Sant'Antimo, dal bancone ai tavoli. Tocca play per fare un giro.",
+        file: "assets/video/reel1.mp4",
+        poster: "assets/video/reel1.webp",
+      },
+      {
+        titolo: "A tavola",
+        descrizione: "Cena, brindisi e convivialità: la cucina e le serate da Lilì, dall'antipasto all'ultimo drink.",
+        file: "assets/video/reel2.mp4",
+        poster: "assets/video/reel2.webp",
+      },
+      {
+        titolo: "Il dinner show",
+        descrizione: "Spettacolo dal vivo, musica e la notte che continua: l'energia delle serate evento.",
+        file: "assets/video/reel3.mp4",
+        poster: "assets/video/reel3.webp",
+      },
+    ],
+  },
+
   /* ---- PRENOTA / MESSAGGI WHATSAPP ----------------------------------------
      Testi precompilati aperti su WhatsApp. {segnaposto} sostituiti in automatico.
   --------------------------------------------------------------------------- */
