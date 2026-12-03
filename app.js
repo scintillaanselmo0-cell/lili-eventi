@@ -163,15 +163,16 @@
       (D.video.sottotitolo ? '<p class="section__subtitle">' + esc(D.video.sottotitolo) + "</p>" : "") +
       "</div>";
     wrap.appendChild(intro);
-    D.video.items.forEach(function (v, i) {
-      var sec = el("section", "vsection reveal" + (i % 2 ? " vsection--rev" : ""));
+    D.video.items.forEach(function (v) {
+      var sec = el("section", "vsection reveal");
       sec.innerHTML =
-        '<div class="vsection__text">' +
+        '<div class="vsection__head">' +
           '<h3 class="vsection__title">' + esc(v.titolo) + "</h3>" +
           (v.descrizione ? '<p class="vsection__desc">' + esc(v.descrizione) + "</p>" : "") +
         "</div>" +
-        '<div class="vsection__media">' +
-          '<video controls preload="none" playsinline poster="' + esc(v.poster) + '" width="720" height="1280">' +
+        '<div class="vstage">' +
+          '<div class="vstage__bg" style="background-image:url(\'' + esc(v.poster) + '\')"></div>' +
+          '<video class="vstage__video" controls preload="none" playsinline poster="' + esc(v.poster) + '">' +
             '<source src="' + esc(v.file) + '" type="video/mp4">' +
           "</video>" +
         "</div>";
