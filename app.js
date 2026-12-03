@@ -163,21 +163,36 @@
       (D.video.sottotitolo ? '<p class="section__subtitle">' + esc(D.video.sottotitolo) + "</p>" : "") +
       "</div>";
     wrap.appendChild(intro);
-    D.video.items.forEach(function (v) {
-      var sec = el("section", "vsection reveal");
+    D.video.items.forEach(function (v, i) {
+      var sec = el("section", "vsection reveal" + (i % 2 ? " vsection--rev" : ""));
       sec.innerHTML =
         '<div class="vsection__head">' +
           '<h3 class="vsection__title">' + esc(v.titolo) + "</h3>" +
           (v.descrizione ? '<p class="vsection__desc">' + esc(v.descrizione) + "</p>" : "") +
         "</div>" +
-        '<div class="vstage">' +
-          '<div class="vstage__bg" style="background-image:url(\'' + esc(v.poster) + '\')"></div>' +
-          '<video class="vstage__video" controls preload="none" playsinline poster="' + esc(v.poster) + '">' +
+        '<div class="vsection__media">' +
+          '<video class="vsection__video" autoplay muted loop playsinline preload="metadata" poster="' + esc(v.poster) + '">' +
             '<source src="' + esc(v.file) + '" type="video/mp4">' +
           "</video>" +
         "</div>";
       wrap.appendChild(sec);
     });
+
+    // autoplay muto in loop, senza controlli: parte quando il video è in vista,
+    // si mette in pausa quando esce (leggerezza + nessun tasto play).
+    var vids = wrap.querySelectorAll(".vsection__video");
+    vids.forEach(function (vd) { vd.muted = true; vd.setAttribute("muted", ""); });
+    if ("IntersectionObserver" in window) {
+      var vio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+          else { e.target.pause(); }
+        });
+      }, { threshold: 0.35 });
+      vids.forEach(function (vd) { vio.observe(vd); });
+    } else {
+      vids.forEach(function (vd) { var p = vd.play(); if (p && p.catch) p.catch(function () {}); });
+    }
   }
 
   /* ---------- GALLERIA ---------- */

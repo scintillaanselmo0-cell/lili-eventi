@@ -176,22 +176,22 @@ h1, h2, h3, .serif {
 
 /* ---------------- VIDEO (sezioni dedicate) ---------------- */
 .video-intro { padding-bottom: var(--s-2); }
-.vsection { max-width: 920px; margin: 0 auto; padding: var(--s-4) var(--s-3); }
+.vsection { max-width: var(--maxw); margin: 0 auto; padding: var(--s-4) var(--s-3); }
 .vsection__head { text-align: center; margin-bottom: var(--s-3); }
 .vsection__title { font-family: "Cormorant Garamond", serif; font-size: clamp(1.7rem, 7vw, 2.3rem); color: var(--ink); font-weight: 600; }
-.vsection__desc { color: var(--ink-soft); margin: .5rem auto 0; font-size: 1rem; max-width: 52ch; }
-/* "stage" largo: video intero al centro, sfondo sfocato a riempire */
-.vstage {
-  position: relative; aspect-ratio: 4/5; max-height: 72vh; margin: 0 auto;
-  border-radius: var(--r-lg); overflow: hidden; background: var(--dark);
-  border: 1px solid var(--line); box-shadow: var(--shadow);
-  display: grid; place-items: center;
+.vsection__desc { color: var(--ink-soft); margin: .5rem auto 0; font-size: 1rem; max-width: 46ch; }
+.vsection__media { max-width: 380px; margin: 0 auto; }
+.vsection__video {
+  width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block;
+  border-radius: var(--r-lg); border: 1px solid var(--line); background: var(--dark); box-shadow: var(--shadow);
 }
-.vstage__bg { position: absolute; inset: 0; background-size: cover; background-position: center; filter: blur(34px) brightness(.5); transform: scale(1.3); }
-.vstage__video { position: relative; z-index: 1; height: 100%; width: auto; max-width: 100%; display: block; }
 @media (min-width: 768px) {
-  .vsection { max-width: var(--maxw); padding: var(--s-5) var(--s-4); }
-  .vstage { aspect-ratio: 1/1; max-width: 560px; max-height: 560px; }
+  .vsection { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-6); align-items: center; padding: var(--s-5) var(--s-4); }
+  .vsection__head { text-align: left; margin: 0; }
+  .vsection__desc { margin-left: 0; }
+  .vsection__media { max-width: 360px; }
+  .vsection--rev .vsection__head { order: 2; }
+  .vsection--rev .vsection__media { order: 1; }
 }
 
 /* ---------------- GALLERIA ---------------- */
