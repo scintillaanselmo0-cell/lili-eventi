@@ -75,7 +75,7 @@ window.LILI = {
     // (prima immagine, mostrata mentre il video carica). Se "video" è vuoto,
     // lo sfondo resta il gradiente premium. Il video parte muto, in loop, autoplay.
     video: "assets/hero.mp4",
-    videoPoster: "assets/hero-poster.jpg",
+    videoPoster: "assets/hero-poster.webp",
     occhiello: "Il salotto premium · Sant'Antimo",
     titolo: "Lilì",
     claim: "Dove ogni serata diventa un ricordo.",
@@ -220,12 +220,12 @@ window.LILI = {
      "img" col percorso del file (es. "assets/gallery/1.webp").
   --------------------------------------------------------------------------- */
   galleria: [
-    { titolo: "Dinner Show", img: "" },
-    { titolo: "La sala", img: "" },
-    { titolo: "Cocktail Bar", img: "" },
-    { titolo: "Eventi privati", img: "" },
-    { titolo: "La cucina", img: "" },
-    { titolo: "Le serate", img: "" },
+    { titolo: "Lo show",              img: "assets/gallery/show.webp" },
+    { titolo: "La sala",              img: "assets/gallery/sala.webp" },
+    { titolo: "Il bancone",           img: "assets/gallery/bancone.webp" },
+    { titolo: "Aperitivo & brindisi", img: "assets/gallery/brindisi.webp" },
+    { titolo: "I cocktail",           img: "assets/gallery/cocktail.webp" },
+    { titolo: "L'atmosfera",          img: "assets/gallery/atmosfera.webp" },
   ],
 
   /* ---- PRENOTA / MESSAGGI WHATSAPP ----------------------------------------

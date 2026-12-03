@@ -154,7 +154,7 @@
     var g = $("#gallery");
     g.innerHTML = D.galleria.map(function (it) {
       if (it.img) {
-        return '<figure class="gtile"><img src="' + esc(it.img) + '" width="540" height="675" loading="lazy" alt="' + esc(it.titolo) + ' — Lilì">' +
+        return '<figure class="gtile"><img src="' + esc(it.img) + '" width="720" height="1280" loading="lazy" alt="' + esc(it.titolo) + ' — Lilì">' +
           '<figcaption class="gtile__label">' + esc(it.titolo) + "</figcaption></figure>";
       }
       return '<figure class="gtile gtile--ph"><figcaption class="gtile__label">' + esc(it.titolo) + "</figcaption></figure>";

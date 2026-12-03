@@ -1,1 +1,0 @@
-Metti qui le foto reali del locale (.webp consigliato). Poi collega i file in data.js -> galleria.
