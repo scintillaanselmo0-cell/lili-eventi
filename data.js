@@ -174,24 +174,6 @@ window.LILI = {
       ],
     },
 
-    {
-      id: "idee2026",
-      nav: "Idee 2026",
-      titolo: "Idee innovative 2026",
-      sottotitolo: "Nuovi format da prenotare in anteprima",
-      items: [
-        { nome: "Cena con Delitto", descrizione: "Un giallo da risolvere a tavola: gli ospiti diventano protagonisti.", tags: ["novità"] },
-        { nome: "Cena al Buio", descrizione: "Un'esperienza sensoriale: il gusto senza la vista, da vivere una volta nella vita.", tags: ["novità"] },
-        { nome: "Silent Disco", descrizione: "Tre dj, una cuffia, zero rumore fuori: la pista che non disturba e non si ferma.", tags: ["novità"] },
-        { nome: "Proposta di matrimonio chiavi in mano", descrizione: "Allestimento, timing e sorpresa: il sì più importante, organizzato nei dettagli.", tags: ["signature"] },
-        { nome: "Gender Reveal & Baby Shower premium", descrizione: "L'annuncio più dolce con un allestimento curato e scenografico.", tags: ["family"] },
-        { nome: "Photo Booth 360°", descrizione: "Video a 360° pronti da condividere: il ricordo che gira sui social.", tags: ["social"] },
-        { nome: "Brunch & DJ domenicale", descrizione: "La domenica diventa lenta e musicale, tra brunch e selezione dj.", tags: ["weekend"] },
-        { nome: "Karaoke Battle / Talent Night", descrizione: "Sfide canore e talenti sul palco: la serata la fanno gli ospiti.", tags: ["interattivo"] },
-        { nome: "San Valentino: Coppie vs Single", descrizione: "Due mondi, una sola serata: romanticismo da un lato, divertimento dall'altro.", tags: ["evento"] },
-      ],
-    },
-
   ],
 
   /* ---- CHI SIAMO ----------------------------------------------------------- */
