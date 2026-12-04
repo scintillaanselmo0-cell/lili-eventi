@@ -90,7 +90,7 @@ h1, h2, h3, .serif {
 .nav__links a { font-size: .9rem; color: inherit; opacity: .78; padding: .4rem .2rem; position: relative; transition: opacity .2s; letter-spacing: .02em; }
 .nav__links a:hover, .nav__links a.is-active { opacity: 1; }
 .nav__links a.is-active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 1.5px; background: var(--accent); }
-.nav__toggle { display: flex; flex-direction: column; gap: 5px; background: none; border: 0; cursor: pointer; padding: 8px; }
+.nav__toggle { display: flex; flex-direction: column; gap: 5px; background: none; border: 0; cursor: pointer; padding: 8px; color: inherit; -webkit-appearance: none; appearance: none; }
 .nav__toggle span { width: 24px; height: 2px; background: currentColor; border-radius: 2px; transition: .25s; }
 .nav__toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .nav__toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
